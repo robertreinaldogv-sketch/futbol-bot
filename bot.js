@@ -1,9 +1,10 @@
+require("dotenv").config();
+
 const TelegramBot = require("node-telegram-bot-api");
 const axios = require("axios");
 
-const TOKEN = "8893335463:AAGkzfBqrql5CCepECJ0HrnzD92P0Cil59A";
-const API_KEY = "81e67a1ef566e8da0db02f0330e60e3b";
-
+const TOKEN = process.env.:AAGkzfBqrql5CCepECJ0HrnzD92P0Cil59A;
+const API_KEY = process.env.81e67a1ef566e8da0db02f0330e60e3b;
 const bot = new TelegramBot(TOKEN, { polling: true });
 
 async function getMatches() {
